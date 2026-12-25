@@ -7,8 +7,8 @@ This Monitor note provides real-time system metrics for monitoring your system's
 
 | Metric                    | Value             |
 | ------------------------- | ----------------- |
-| 🖥️ CPU Usage              | 15.20%       |
-| 💾 RAM Usage              | 2.95 GB       |
+| 🖥️ CPU Usage              | 5.61%       |
+| 💾 RAM Usage              | 2.94 GB       |
 | 💽 ROM Usage              | 58.72 GB       |
 | 🌐 WiFi Speed             | N/A      |
 
@@ -16,12 +16,12 @@ This Monitor note provides real-time system metrics for monitoring your system's
 
 ### 🖥️ CPU Usage
 
-- **Current Usage**: 15.20%
+- **Current Usage**: 5.61%
 - **Cores**: 4
 
 ### 💾 RAM Usage
 
-- **Used Memory**: 2.95 GB
+- **Used Memory**: 2.94 GB
 - **Total Memory**: 15.61 GB
 
 ### 💽 ROM Usage
